@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">sto</string>
+    <string name="service_name">Название услуги</string>
+    <string name="service_price">Цена</string>
+    <string name="save_service">Сохранить услугу</string>
+    <string name="client_name">ФИО клиента</string>
+    <string name="car_name">Автомобиль</string>
+    <string name="request_name">Услуга</string>
+    <string name="save_request">Сохранить заявку</string>
+    <string name="edit_request">Редактировать</string>
+    <string name="add_request">Добавить заявку</string>
+    <string name="delete_request">Удалить заявку</string>
+
+
+</resources>
